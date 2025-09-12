@@ -1,2 +1,3 @@
 # Weather-App
-Live changes to weather in the UK
+Live changes to the weather in the UK
+Through a weather API
